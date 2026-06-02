@@ -22,10 +22,7 @@ jobs:
         uses: azure/setup-helm@v4
 
       - name: Update chart dependencies
-        run: |
-          # libcoder is a local dependency; package it first so the parent chart resolves
-          helm package charts/libcoder -d charts/
-          helm dependency build .
+        run: helm dependency update .
 
       - name: Configure Git
         run: |
@@ -54,9 +51,7 @@ jobs:
         uses: azure/setup-helm@v4
 
       - name: Update chart dependencies
-        run: |
-          helm package charts/libcoder -d charts/
-          helm dependency build .
+        run: helm dependency update .
 
       - name: Login to GHCR
         run: echo "${{ secrets.GITHUB_TOKEN }}" | helm registry login ghcr.io -u ${{ github.actor }} --password-stdin
