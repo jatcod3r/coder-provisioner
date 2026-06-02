@@ -1,0 +1,31 @@
+apiVersion: v1
+entries:
+  coder-provisioner:
+  - apiVersion: v2
+    appVersion: 2.33.6
+    created: "2026-06-02T06:37:35.629625757Z"
+    dependencies:
+    - name: libcoder
+      repository: file://charts/libcoder
+      version: 0.1.0
+    description: External provisioner daemon for Coder. This is an Enterprise feature;
+      contact sales@coder.com.
+    digest: 0375304de1768b04a0bc2e81c23b8dec991080c83451df495de40aea6aef8b25
+    home: https://github.com/coder/coder
+    icon: https://helm.coder.com/coder_logo_black.png
+    keywords:
+    - coder
+    - terraform
+    kubeVersion: '>= 1.19.0-0'
+    maintainers:
+    - email: support@coder.com
+      name: Coder Technologies, Inc.
+      url: https://coder.com/contact
+    name: coder-provisioner
+    sources:
+    - https://github.com/coder/coder/tree/main/helm/provisioner
+    type: application
+    urls:
+    - https://github.com/jatcod3r/coder-provisioner/releases/download/coder-provisioner-2.33.6/coder-provisioner-2.33.6.tgz
+    version: 2.33.6
+generated: "2026-06-02T06:37:35.629634783Z"
