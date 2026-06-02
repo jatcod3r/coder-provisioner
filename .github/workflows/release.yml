@@ -45,7 +45,7 @@ jobs:
         run: |
           cr upload \
             --owner "${{ github.repository_owner }}" \
-            --repo "${{ github.event.repository.name }}" \
+            --git-repo "${{ github.event.repository.name }}" \
             --package-path .cr-release-packages \
             --token "${{ secrets.GITHUB_TOKEN }}" \
             --make-release-latest \
@@ -57,7 +57,7 @@ jobs:
         run: |
           cr index \
             --owner "${{ github.repository_owner }}" \
-            --repo "${{ github.event.repository.name }}" \
+            --git-repo "${{ github.event.repository.name }}" \
             --package-path .cr-release-packages \
             --index-path ./index.yaml \
             --pages-branch gh-pages \
